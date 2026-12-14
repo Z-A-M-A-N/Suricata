@@ -1,2 +1,3 @@
 - https://docs.suricata.io/en/latest/install/ubuntu.html#
 - https://docs.suricata.io/en/latest/quickstart.html#basic-setup
+- https://docs.suricata.io/en/latest/quickstart.html#alerting
